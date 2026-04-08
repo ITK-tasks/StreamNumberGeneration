@@ -1,3 +1,5 @@
+package example;
+
 import java.util.List;
 
 public class StreamCollectorsExample {
@@ -9,5 +11,9 @@ public class StreamCollectorsExample {
                 new Order("Tablet", 500.0),
                 new Order("Smartphone", 900.0)
         );
+        StreamNumberGeneration streamNumberGeneration = new StreamNumberGeneration();
+        streamNumberGeneration.printThreeMostExpensiveProducts(orders);
     }
+
+
 }

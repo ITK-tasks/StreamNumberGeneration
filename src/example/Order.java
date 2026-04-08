@@ -1,3 +1,5 @@
+package example;
+
 class Order {
     private String product;
     private double cost;
